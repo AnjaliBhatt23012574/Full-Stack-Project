@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Q3 Source Code</title>
+</head>
+
+<body>
+
+<h2>Q3 - Page View Counter (Source Code)</h2>
+
+<pre>
+&lt;?php
+session_start();
+
+if(isset($_SESSION['count'])) {
+    $_SESSION['count']++;
+} else {
+    $_SESSION['count'] = 1;
+}
+?&gt;
+
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;Page Views&lt;/title&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+
+&lt;h2&gt;Page View Counter&lt;/h2&gt;
+
+&lt;?php
+echo "Page views: " . $_SESSION['count'];
+?&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+
+</body>
+</html>

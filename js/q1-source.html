@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Question 1 - Source Code</title>
+</head>
+
+<body>
+
+<h2>Credit Card Validation - Source Code</h2>
+
+<pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;Validate Cards&lt;/title&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+
+  &lt;h2&gt;Credit Card Validator&lt;/h2&gt;
+
+  &lt;input type="text" id="num" placeholder="Enter card number"&gt;
+  &lt;button onclick="validate()"&gt;Check&lt;/button&gt;
+
+  &lt;p id="result"&gt;&lt;/p&gt;
+
+  &lt;script&gt;
+    function validate() {
+      let num = document.getElementById("num").value;
+      let result = document.getElementById("result");
+
+      let mpattern = /^5[1-5][0-9]{14}$/; 
+      let vpattern = /^(4[0-9]{12}|4[0-9]{15})$/;
+      let apattern = /^3[47][0-9]{13}$/;
+
+      if (mpattern.test(num)) {
+        result.innerText = "MasterCard";
+      } 
+      else if (vpattern.test(num)) {
+        result.innerText = "Visa Card";
+      } 
+      else if (apattern.test(num)) {
+        result.innerText = "American Express";
+      } 
+      else {
+        result.innerText = "Invalid Card Number";
+      }
+    }
+  &lt;/script&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+
+</body>
+
+</html>

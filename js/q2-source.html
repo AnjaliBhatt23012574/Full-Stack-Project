@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Source Code</title>
+</head>
+
+<body>
+
+<h2>Form Validation - Source Code</h2>
+
+<pre>
+&lt;!Doctype HTML&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;title&gt;Form Validation&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;form onsubmit="return validate(event)"&gt;
+
+&lt;label&gt;Name : &lt;/label&gt;
+&lt;input type="text" id="name"&gt;&lt;br&gt;&lt;br&gt;
+
+&lt;label&gt;Email : &lt;/label&gt;
+&lt;input type="text" id="email"&gt;&lt;br&gt;&lt;br&gt;
+
+&lt;label&gt;Password : &lt;/label&gt;
+&lt;input type="password" id="pass"&gt;&lt;br&gt;&lt;br&gt;
+
+&lt;button type="submit"&gt;check&lt;/button&gt;
+&lt;p id="msg"&gt;&lt;/p&gt;
+
+&lt;/form&gt;
+
+&lt;script&gt;
+function validate(event){
+event.preventDefault();
+
+let name=document.getElementById("name").value;
+let email=document.getElementById("email").value;
+let pass=document.getElementById("pass").value;
+let result=document.getElementById("msg");
+
+let nPattern=/^[a-zA-Z]{3,}$/;
+let ePattern=/^[a-zA-Z0-9_+%.-]+@[a-zA-Z0-9.-]+\.[a-z]{2,}$/;
+let pPattern=/^(?=.*[0-9])(?=.*[!@#$%^&*()_\-+=]).{8,}$/;
+
+if(!nPattern.test(name)) {
+result.innerText="Invalid";
+return false;
+}
+else if(!ePattern.test(email)){
+result.innerText="Invalid";
+return false;
+}
+else if(!pPattern.test(pass)){
+result.innerText="Invalid";
+return false;
+}
+else{
+result.innerText="Valid";
+return true;
+}
+}
+&lt;/script&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+
+</body>
+</html>

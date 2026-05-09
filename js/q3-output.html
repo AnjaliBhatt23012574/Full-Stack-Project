@@ -1,0 +1,37 @@
+<!Doctype HTML>
+<html>
+<head>
+<title>Country Quiz</title>
+</head>
+<body>
+<label>Country : </label>
+<select id="country">
+<option>India</option>
+<option>USA</option>
+<option>France</option>
+<option>Japan</option>
+</select>
+<label>Capital : </label>
+<select id="capital">
+<option>Delhi</option>
+<option>WashingTon DC</option>
+<option>Paris</option>
+<option>Tokyo</option>
+</select>
+<button onclick="validate()">check</button>
+<p id="result"></p>
+<script>
+function validate(){
+let country=document.getElementById("country").value;
+let capital=document.getElementById("capital").value;
+let result=document.getElementById("result");
+let dict={
+"India":"Delhi", "USA": "WashingTon DC", "France":"Paris", "Japan": "Tokyo"
+};
+if(dict[country]!=capital) result.innerText="Incorrect";
+else result.innerText="Correct";
+}
+</script>
+</body>
+</html>
+

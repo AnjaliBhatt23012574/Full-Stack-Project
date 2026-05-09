@@ -1,0 +1,41 @@
+<!Doctype HTML>
+<html>
+<head>
+<title>Simple Calculator</title>
+</head>
+<body>
+<script>
+function makeExpr(a){
+var val=document.getElementById("input").value;
+val+=a;
+document.getElementById("input").value=val;
+}
+function evalExpr(){
+var val=document.getElementById("input").value;
+val=eval(val);
+document.getElementById("input").value=val;
+}
+function clearExpr(){
+document.getElementById("input").value="";
+}
+</script>
+<input type="text" id="input"><br>
+<button onclick="makeExpr('0')">0</button>
+<button onclick="makeExpr('1')">1</button>
+<button onclick="makeExpr('2')">2</button>
+<button onclick="makeExpr('+')">+</button><br>
+<button onclick="makeExpr('3')">3</button>
+<button onclick="makeExpr('4')">4</button>
+<button onclick="makeExpr('5')">5</button>
+<button onclick="makeExpr('-')">-</button><br>
+<button onclick="makeExpr('6')">6</button>
+<button onclick="makeExpr('7')">7</button>
+<button onclick="makeExpr('8')">8</button>
+<button onclick="makeExpr('*')">*</button><br>
+<button onclick="makeExpr('9')">9</button>
+<button onclick="makeExpr('/')">/</button>
+<button onclick="makeExpr('%')">%</button>
+<button onclick="evalExpr()">=</button><br>
+<button onclick="clearExpr()">clear</button><br>
+</body>
+</html>

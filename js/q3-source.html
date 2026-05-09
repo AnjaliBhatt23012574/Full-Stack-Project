@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Country Quiz - Source Code</title>
+</head>
+
+<body>
+
+<h2>Country Quiz - Source Code</h2>
+
+<pre>
+&lt;!Doctype HTML&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;title&gt;Country Quiz&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;label&gt;Country : &lt;/label&gt;
+&lt;select id="country"&gt;
+&lt;option&gt;India&lt;/option&gt;
+&lt;option&gt;USA&lt;/option&gt;
+&lt;option&gt;France&lt;/option&gt;
+&lt;option&gt;Japan&lt;/option&gt;
+&lt;/select&gt;
+
+&lt;label&gt;Capital : &lt;/label&gt;
+&lt;select id="capital"&gt;
+&lt;option&gt;Delhi&lt;/option&gt;
+&lt;option&gt;WashingTon DC&lt;/option&gt;
+&lt;option&gt;Paris&lt;/option&gt;
+&lt;option&gt;Tokyo&lt;/option&gt;
+&lt;/select&gt;
+
+&lt;button onclick="validate()"&gt;check&lt;/button&gt;
+&lt;p id="result"&gt;&lt;/p&gt;
+
+&lt;script&gt;
+function validate(){
+let country=document.getElementById("country").value;
+let capital=document.getElementById("capital").value;
+let result=document.getElementById("result");
+
+let dict={
+"India":"Delhi",
+"USA":"WashingTon DC",
+"France":"Paris",
+"Japan":"Tokyo"
+};
+
+if(dict[country]!=capital)
+result.innerText="Incorrect";
+else
+result.innerText="Correct";
+}
+&lt;/script&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+
+</body>
+</html>

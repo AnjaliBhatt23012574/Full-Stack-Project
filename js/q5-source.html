@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Maruti Survey - Source Code</title>
+</head>
+
+<body>
+
+<h2>Maruti Car Survey - Source Code</h2>
+
+<pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;Maruti Survey&lt;/title&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+
+&lt;script&gt;
+function update() {
+    let city = document.getElementById("city").value;
+    let car = document.getElementById("car").value;
+    let cellId = city + "_" + car;
+    
+    let cell = document.getElementById(cellId);
+    let count = parseInt(cell.innerHTML) + 1;
+    cell.innerHTML = count;
+}
+&lt;/script&gt;
+
+&lt;h3&gt;Maruti Car Survey&lt;/h3&gt;
+
+&lt;p&gt;Select Metro City:&lt;/p&gt;
+&lt;select id="city"&gt;
+    &lt;option value="Delhi"&gt;Delhi&lt;/option&gt;
+    &lt;option value="Mumbai"&gt;Mumbai&lt;/option&gt;
+    &lt;option value="Chennai"&gt;Chennai&lt;/option&gt;
+    &lt;option value="Kolkatta"&gt;Kolkatta&lt;/option&gt;
+&lt;/select&gt;
+
+&lt;p&gt;Select Maruti Model:&lt;/p&gt;
+&lt;select id="car"&gt;
+    &lt;option value="K10"&gt;Maruti-K10&lt;/option&gt;
+    &lt;option value="Zen"&gt;Zen-Astelo&lt;/option&gt;
+    &lt;option value="Wagnor"&gt;Wagnor&lt;/option&gt;
+    &lt;option value="SX4"&gt;Maruti-SX4&lt;/option&gt;
+&lt;/select&gt;
+
+&lt;button onclick="update()"&gt;Update Count&lt;/button&gt;
+
+&lt;table border="1" cellspacing="0" cellpadding="10"&gt;
+    &lt;tr&gt;
+        &lt;th&gt;City / Model&lt;/th&gt;
+        &lt;th&gt;Maruti-K10&lt;/th&gt;
+        &lt;th&gt;Zen-Astelo&lt;/th&gt;
+        &lt;th&gt;Wagnor&lt;/th&gt;
+        &lt;th&gt;Maruti-SX4&lt;/th&gt;
+    &lt;/tr&gt;
+
+    &lt;tr&gt;
+        &lt;th&gt;Delhi&lt;/th&gt;
+        &lt;td id="Delhi_K10"&gt;0&lt;/td&gt;
+        &lt;td id="Delhi_Zen"&gt;0&lt;/td&gt;
+        &lt;td id="Delhi_Wagnor"&gt;0&lt;/td&gt;
+        &lt;td id="Delhi_SX4"&gt;0&lt;/td&gt;
+    &lt;/tr&gt;
+
+    &lt;tr&gt;
+        &lt;th&gt;Mumbai&lt;/th&gt;
+        &lt;td id="Mumbai_K10"&gt;0&lt;/td&gt;
+        &lt;td id="Mumbai_Zen"&gt;0&lt;/td&gt;
+        &lt;td id="Mumbai_Wagnor"&gt;0&lt;/td&gt;
+        &lt;td id="Mumbai_SX4"&gt;0&lt;/td&gt;
+    &lt;/tr&gt;
+
+    &lt;tr&gt;
+        &lt;th&gt;Chennai&lt;/th&gt;
+        &lt;td id="Chennai_K10"&gt;0&lt;/td&gt;
+        &lt;td id="Chennai_Zen"&gt;0&lt;/td&gt;
+        &lt;td id="Chennai_Wagnor"&gt;0&lt;/td&gt;
+        &lt;td id="Chennai_SX4"&gt;0&lt;/td&gt;
+    &lt;/tr&gt;
+
+    &lt;tr&gt;
+        &lt;th&gt;Kolkatta&lt;/th&gt;
+        &lt;td id="Kolkatta_K10"&gt;0&lt;/td&gt;
+        &lt;td id="Kolkatta_Zen"&gt;0&lt;/td&gt;
+        &lt;td id="Kolkatta_Wagnor"&gt;0&lt;/td&gt;
+        &lt;td id="Kolkatta_SX4"&gt;0&lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+
+</body>
+</html>

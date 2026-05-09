@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Q4 Source Code</title>
+
+    <style>
+
+        body{
+            font-family: Arial;
+            background-color: #f4f4f4;
+            padding: 30px;
+        }
+
+        pre{
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            overflow-x: auto;
+            white-space: pre-wrap;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<pre>
+&lt;!Doctype html&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;title&gt;Form&lt;/title&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+
+&lt;form&gt;
+
+&lt;fieldset style="width:400px"&gt;
+
+&lt;legend&gt;Basic Information&lt;/legend&gt;
+
+&lt;label for="fullname"&gt;Full Name: &lt;/label&gt;
+&lt;input type="text" id="fullname" required&gt;
+&lt;br&gt;&lt;br&gt;
+
+&lt;label for="birth"&gt;Birth Date: &lt;/label&gt;
+&lt;input type="date" id="birth"&gt;
+&lt;br&gt;&lt;br&gt;
+
+&lt;label&gt;Gender: &lt;/label&gt;
+
+&lt;input type="radio" id="male" name="gender"&gt;
+&lt;label for="male"&gt;Male&lt;/label&gt;
+
+&lt;input type="radio" id="female" name="gender"&gt;
+&lt;label for="female"&gt;Female&lt;/label&gt;
+
+&lt;br&gt;&lt;br&gt;
+
+&lt;label for="address"&gt;Address: &lt;/label&gt;
+&lt;input type="text" id="address"&gt;
+&lt;br&gt;&lt;br&gt;
+
+&lt;label for="number"&gt;Phone Number: &lt;/label&gt;
+&lt;input type="tel" id="number" pattern="[0-9]{10}" required&gt;
+&lt;br&gt;&lt;br&gt;
+
+&lt;/fieldset&gt;
+
+&lt;fieldset style="width:400px"&gt;
+
+&lt;legend&gt;Extra Information&lt;/legend&gt;
+
+&lt;label&gt;Interests: &lt;/label&gt;
+
+&lt;input type="checkbox" id="books"&gt;
+&lt;label for="books"&gt;Books&lt;/label&gt;
+
+&lt;input type="checkbox" id="movies"&gt;
+&lt;label for="movies"&gt;Movies&lt;/label&gt;
+
+&lt;input type="checkbox" id="videogames"&gt;
+&lt;label for="videogames"&gt;Videogames&lt;/label&gt;
+
+&lt;br&gt;&lt;br&gt;
+
+&lt;label for="color"&gt;Favorite Color: &lt;/label&gt;
+&lt;input type="color" id="color"&gt;
+
+&lt;br&gt;&lt;br&gt;
+
+&lt;/fieldset&gt;
+
+&lt;input type="submit" value="Send Data"&gt;
+&lt;input type="reset" value="Reset Form"&gt;
+
+&lt;/form&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+
+</body>
+
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Q5 Source Code</title>
+</head>
+
+<body>
+
+<h2>Q5 - PHP Login System (Source Code)</h2>
+
+<pre>
+&lt;?php
+session_start();
+
+// predefined credentials
+$valid_user = "admin";
+$valid_pass = "1234";
+
+$message = "";
+
+// when form is submitted
+if(isset($_POST['login'])){
+
+    $uid = $_POST['userid'];
+    $pass = $_POST['password'];
+
+    if($uid == $valid_user && $pass == $valid_pass){
+        $_SESSION['user'] = $uid;
+    } else {
+        $message = "Invalid Username or Password";
+    }
+}
+
+// logout
+if(isset($_GET['logout'])){
+    session_destroy();
+    header("Location: q5.php");
+    exit();
+}
+?&gt;
+
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;Login System&lt;/title&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+
+&lt;div class="box"&gt;
+
+&lt;?php if(!isset($_SESSION['user'])) { ?&gt;
+
+    &lt;h2&gt;Login Form&lt;/h2&gt;
+
+    &lt;form method="post"&gt;
+        &lt;input type="text" name="userid" placeholder="User ID" required&gt;&lt;br&gt;
+        &lt;input type="password" name="password" placeholder="Password" required&gt;&lt;br&gt;
+        &lt;button type="submit" name="login"&gt;Login&lt;/button&gt;
+    &lt;/form&gt;
+
+    &lt;p class="error"&gt;&lt;?php echo $message; ?&gt;&lt;/p&gt;
+
+&lt;?php } else { ?&gt;
+
+    &lt;h1&gt;Welcome &lt;?php echo $_SESSION['user']; ?&gt;&lt;/h1&gt;
+
+    &lt;p&gt;You are successfully logged in.&lt;/p&gt;
+
+    &lt;a href="q5.php?logout=true"&gt;Logout&lt;/a&gt;
+
+&lt;?php } ?&gt;
+
+&lt;/div&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!Doctype HTML>
+<html>
+<head>
+<title>Form Validation</title>
+</head>
+<body>
+<form onsubmit="return validate(event)">
+<label>Name : </label>
+<input type="text" id="name"><br><br>
+<label> Email : </label>
+<input type="text" id="email"><br><br>
+<label> Password : </label>
+<input type="password" id="pass"><br><br>
+<button type="submit">check</button>
+<p id="msg"></p>
+</form>
+<script>
+function validate(event){
+event.preventDefault();
+let name=document.getElementById("name").value;
+let email=document.getElementById("email").value;
+let pass=document.getElementById("pass").value;
+let result=document.getElementById("msg");
+let nPattern=/^[a-zA-Z]{3,}$/;
+let ePattern=/^[a-zA-Z0-9_+%.-]+@[a-zA-Z0-9.-]+\.[a-z]{2,}$/;
+let pPattern=/^(?=.*[0-9])(?=.*[!@#$%^&*()_\-+=]).{8,}$/;
+if(!nPattern.test(name)) {
+result.innerText="Invalid";
+return false;
+}
+else if(!ePattern.test(email)){
+result.innerText="Invalid";
+return false;
+}
+else if(!pPattern.test(pass)){
+result.innerText="Invalid";
+return false;
+}
+else{
+result.innerText="Valid";
+return true;
+}
+}
+</script>
+</body>
+</html>

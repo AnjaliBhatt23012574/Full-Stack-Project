@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Simple Calculator - Source Code</title>
+</head>
+
+<body>
+
+<h2>Simple Calculator - Source Code</h2>
+
+<pre>
+&lt;!Doctype HTML&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;title&gt;Simple Calculator&lt;/title&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+
+&lt;script&gt;
+function makeExpr(a){
+var val=document.getElementById("input").value;
+val+=a;
+document.getElementById("input").value=val;
+}
+
+function evalExpr(){
+var val=document.getElementById("input").value;
+val=eval(val);
+document.getElementById("input").value=val;
+}
+
+function clearExpr(){
+document.getElementById("input").value="";
+}
+&lt;/script&gt;
+
+&lt;input type="text" id="input"&gt;&lt;br&gt;
+
+&lt;button onclick="makeExpr('0')"&gt;0&lt;/button&gt;
+&lt;button onclick="makeExpr('1')"&gt;1&lt;/button&gt;
+&lt;button onclick="makeExpr('2')"&gt;2&lt;/button&gt;
+&lt;button onclick="makeExpr('+')"&gt;+&lt;/button&gt;&lt;br&gt;
+
+&lt;button onclick="makeExpr('3')"&gt;3&lt;/button&gt;
+&lt;button onclick="makeExpr('4')"&gt;4&lt;/button&gt;
+&lt;button onclick="makeExpr('5')"&gt;5&lt;/button&gt;
+&lt;button onclick="makeExpr('-')"&gt;-&lt;/button&gt;&lt;br&gt;
+
+&lt;button onclick="makeExpr('6')"&gt;6&lt;/button&gt;
+&lt;button onclick="makeExpr('7')"&gt;7&lt;/button&gt;
+&lt;button onclick="makeExpr('8')"&gt;8&lt;/button&gt;
+&lt;button onclick="makeExpr('*')"&gt;*&lt;/button&gt;&lt;br&gt;
+
+&lt;button onclick="makeExpr('9')"&gt;9&lt;/button&gt;
+&lt;button onclick="makeExpr('/')"&gt;/&lt;/button&gt;
+&lt;button onclick="makeExpr('%')"&gt;%&lt;/button&gt;
+&lt;button onclick="evalExpr()"&gt;=&lt;/button&gt;&lt;br&gt;
+
+&lt;button onclick="clearExpr()"&gt;clear&lt;/button&gt;&lt;br&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+
+</body>
+</html>

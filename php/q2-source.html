@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Q2 Source Code</title>
+</head>
+
+<body>
+
+<h2>Q2 - PHP Cookie Example (Source Code)</h2>
+
+<pre>
+&lt;?php
+setcookie("color", "blue", time() + 3600, "/");
+?&gt;
+
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;Cookie Example&lt;/title&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+
+&lt;h2&gt;Cookie Demo&lt;/h2&gt;
+
+&lt;?php
+if(isset($_COOKIE["color"])) {
+    echo "Cookie value: " . $_COOKIE["color"];
+} else {
+    echo "Cookie not set. Refresh page.";
+}
+?&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+
+</body>
+</html>

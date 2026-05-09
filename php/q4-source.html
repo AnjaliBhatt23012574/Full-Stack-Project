@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Q3 Source Code</title>
+</head>
+
+<body>
+
+<h2>Q3 - Last Visited Cookie (Source Code)</h2>
+
+<pre>
+&lt;?php
+if(isset($_COOKIE['last'])) {
+    $last = $_COOKIE['last'];
+} else {
+    $last = "First visit!";
+}
+
+setcookie("last", date("H:i:s d-m-Y"), time() + 3600, "/");
+?&gt;
+
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;Last Visited&lt;/title&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+
+&lt;h2&gt;Last Visit Information&lt;/h2&gt;
+
+&lt;?php
+echo "Last visited on: " . $last;
+?&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+
+</body>
+</html>
